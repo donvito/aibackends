@@ -351,6 +351,8 @@ Full command reference: `docs/cli.md`.
 
 ## Docs and Examples
 
+- [Why Local AI Will Prevail](docs/articles/why-local-ai-will-prevail.md) for
+  the case for owning your AI
 - `docs/usage.md` for install, local runtimes, tasks, and workflows
 - `docs/concepts.md` for task, runtime, backend, model, and workflow terms
 - `docs/extending.md` for custom runtimes, backends, tasks, and workflows

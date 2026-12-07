@@ -26,3 +26,8 @@ print(result.total)
 - [Extending](extending.md): add a runtime, model profile, backend, task, or workflow by adding focused files.
 - [API Reference](api-reference/index.md): the public API groups.
 
+## Articles
+
+- [Why Local AI Will Prevail](articles/why-local-ai-will-prevail.md): why owning
+  your inference matters, and how self-hosted and frontier models can coexist.
+

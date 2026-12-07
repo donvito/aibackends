@@ -11,3 +11,5 @@ nav:
   - CLI: cli.md
   - Extending: extending.md
   - API Reference: api-reference/index.md
+  - Articles:
+      - Why Local AI Will Prevail: articles/why-local-ai-will-prevail.md
